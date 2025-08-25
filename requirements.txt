@@ -1,0 +1,11 @@
+# IPS Patcher - Python Dependencies
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# For future enhancements, consider:
+# argparse      - Already in standard library
+# pathlib       - Already in standard library  
+# tkinter       - For GUI (if adding GUI interface)
+# pytest        - For unit testing
+# black         - For code formatting
+# flake8        - For linting
